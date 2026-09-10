@@ -38,7 +38,7 @@ TaskFlow/
 
 The component tree under `src/components/` is organized by feature area rather than by type, including dedicated subdirectories: `adventure/`, `chat/`, `common/`, `forms/`, `icons/`, `modals/`, `notepad/`, `providers/`, and `workspace/`.
 
-Top-level views/components include the Kanban board, table view, timeline view, daily tasks view, admin dashboard, gamification view, chat view, meetings view, ticket system view, notepad view, form builder view, relationship graph view, audit log view, backup/restore view, and user/access management views. See [[04 Features]] for what each does.
+Top-level views/components include the Kanban board, table view, timeline view, daily tasks view, admin dashboard, gamification view, chat view, meetings view, ticket system view, notepad view, form builder view, relationship graph view, audit log view, backup/restore view, and user/access management views. See [[Features]] for what each does.
 
 ## Backend
 
